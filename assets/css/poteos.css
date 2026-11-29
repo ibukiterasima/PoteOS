@@ -125,6 +125,23 @@ body.dark .menubar-popover{background:rgba(35,43,37,.97);border-color:rgba(255,2
 @keyframes sleepScreenDim{0%,38%{background-color:rgba(0,0,0,0)}58%{background-color:rgba(0,0,0,.88)}68%,100%{background-color:#000}}
 @keyframes sleepLine{0%{opacity:0;transform:scaleX(0)}12%{opacity:1;transform:scaleX(.08)}34%,58%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.overlay.sleep,.overlay.sleep .sleep-powerdown{animation-duration:.01ms!important}}
+
+/* Device modes: the phone profile can be enabled on any screen. */
+body.phone-mode .topbar{left:50%;right:auto;width:min(100vw,430px);height:34px;transform:translateX(-50%);padding-left:8px;padding-right:8px}
+body.phone-mode .menuleft{min-width:0;flex:1;gap:5px;overflow:hidden}body.phone-mode .system-menu{min-width:0;flex:1;overflow-x:auto;scrollbar-width:none}body.phone-mode .system-menu::-webkit-scrollbar{display:none}
+body.phone-mode .home{inset:34px auto 76px;left:50%;right:auto;width:min(100vw,430px);transform:translateX(-50%);padding:16px}
+body.phone-mode .welcome{position:absolute;left:16px;right:16px;bottom:12px;margin:0;min-width:0;max-width:none;padding:15px 18px;text-align:right}
+body.phone-mode .welcome .clock{font-size:clamp(58px,17vw,76px)}
+body.phone-mode .icon{width:62px;height:76px}
+body.phone-mode .dock{left:50%;right:auto;bottom:max(9px,env(safe-area-inset-bottom));width:max-content;max-width:min(calc(100vw - 12px),418px);min-height:67px;transform:translateX(-50%);gap:1px;padding:5px 6px 4px;border-radius:17px}
+body.phone-mode .dock button.dock-item{min-width:49px;height:56px;padding:3px 2px}
+body.phone-mode .dock-label{max-width:57px;font-size:9px}
+body.phone-mode .dock .dock-desktop{min-width:58px}
+body.phone-mode .window.phone-window{position:fixed!important;left:50%!important;right:auto!important;top:34px!important;transform:translateX(-50%)!important;width:min(100vw,430px)!important;height:calc(100dvh - 34px)!important;max-height:none!important;border-radius:20px 20px 0 0!important}
+body.phone-mode .window.phone-window .resize-handle{display:none!important}
+.recovery-button{margin-top:10px;border:0;background:transparent;color:#55735b;text-decoration:underline;text-underline-offset:3px;font-size:12px}
+body.dark .recovery-button{color:#c7dec8}
+@media(max-width:650px){body.pc-mode .window{position:absolute!important;left:50%!important;right:auto!important;top:50%!important;transform:translate(-50%,-50%)!important;width:calc(100vw - 22px)!important;height:min(520px,calc(100dvh - 108px))!important;max-height:none!important;border-radius:16px!important}body.pc-mode .window.max{left:6px!important;top:38px!important;transform:none!important;width:calc(100vw - 12px)!important;height:calc(100dvh - 112px)!important}.login-card input[inputmode="numeric"]{font-size:18px;letter-spacing:.18em}}
 body.dark .overlay.boot{background:radial-gradient(ellipse at 50% 110%,rgba(90,121,94,.52),transparent 54%),linear-gradient(160deg,#263b32,#1e2b24 55%,#18221c);color:#edf3e9}body.dark .overlay.boot:before{opacity:.4}body.dark .bootlogo{color:#f1f4e9;text-shadow:0 3px 24px rgba(0,0,0,.42)}body.dark .boot-tagline{color:#d4e2d2}body.dark .boot-note,body.dark .boot-skip{color:rgba(229,239,224,.72)}body.dark .bootmark{stroke:#d8e9d7}
 body.dark .lockscene{filter:brightness(.68) saturate(.8)}body.dark .lock-menubar{background:rgba(15,22,18,.36);color:#f4f6f2}body.dark .login-card{background:rgba(31,39,33,.88);border-color:rgba(255,255,255,.23);color:#f1f4ee;box-shadow:0 28px 85px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.13)}body.dark .login-card p,body.dark .recovery-note{color:#c3cec4}body.dark .login-mark{background:linear-gradient(145deg,#536759,#35453a);border-color:rgba(255,255,255,.18);color:#e5eee2}body.dark .login-card .field{background:#242d27;color:#f4f6f2;border-color:#738076}body.dark .login-card .btn.primary{background:#608b68;color:#fff}body.dark .login-error{color:#ffb5a8}body.dark .lock-bottom{color:rgba(255,255,255,.88)}
 @media(min-width:651px) and (max-width:950px){.icons{right:12px;grid-template-columns:repeat(2,68px);max-width:148px}.icon{font-size:10px}.welcome{left:28px;bottom:92px;max-width:255px}.welcome .clock{font-size:56px}.dock{gap:3px;padding:7px 8px}.dock button{width:43px;height:43px}}
