@@ -120,9 +120,9 @@ body.dark .menubar-popover{background:rgba(35,43,37,.97);border-color:rgba(255,2
 
 /* Sleep sequence: draw the line, dim the desktop, then close the line. */
 .overlay.sleep{background-color:transparent;animation:sleepScreenDim 1s linear both}
-.overlay.sleep .sleep-powerdown{width:min(420px,74vw);height:2px;overflow:visible;background:transparent;box-shadow:none;transform:scaleX(0);opacity:0;animation:sleepLine 1s ease-in-out both}
-.overlay.sleep .sleep-powerdown span{width:100%;height:100%;background:#fff;box-shadow:0 0 5px #fff,0 0 16px rgba(238,246,234,.85);transform:scaleX(0);animation:none}
-@keyframes sleepScreenDim{0%,38%{background-color:rgba(0,0,0,0)}58%{background-color:rgba(0,0,0,.88)}68%,100%{background-color:#000}}
+.overlay.sleep .sleep-powerdown{width:min(420px,74vw);height:2px;overflow:visible;background:transparent;box-shadow:none;transform:scaleX(0);transform-origin:center;opacity:0;animation:sleepLine 1s ease-in-out both}
+.overlay.sleep .sleep-powerdown span{width:100%;height:100%;background:#fff;box-shadow:0 0 5px #fff,0 0 16px rgba(238,246,234,.85);transform:none;animation:none}
+@keyframes sleepScreenDim{0%,38%{background-color:rgba(0,0,0,0)}54%,100%{background-color:#000}}
 @keyframes sleepLine{0%{opacity:0;transform:scaleX(0)}12%{opacity:1;transform:scaleX(.08)}34%,58%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.overlay.sleep,.overlay.sleep .sleep-powerdown{animation-duration:.01ms!important}}
 
